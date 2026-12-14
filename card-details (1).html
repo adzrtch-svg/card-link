@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Card details preview</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    min-height: 100svh;
+    display: grid;
+    place-items: center;
+    padding: 16px;
+    background: linear-gradient(#fdf2f0, #ff988f);
+    color: #000;
+    font-family: system-ui, sans-serif;
+  }
+  main { width: min(100%, 420px); padding: 24px 18px; border-radius: 16px; background: #fdf2f0; }
+  h1 { margin: 0 0 20px; font-size: clamp(24px, 6vw, 30px); }
+  .fields { display: grid; gap: 14px; }
+  .row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  dl, dd { margin: 0; }
+  dt { margin-bottom: 6px; font-size: 14px; font-weight: 600; }
+  dd { display: flex; align-items: center; min-height: 48px; padding: 10px 12px; border: 1px solid #858585; border-radius: 9px; background: #fff; }
+  button { width: 100%; min-height: 48px; margin-top: 20px; border: 0; border-radius: 9px; background: #000; color: #fdf2f0; font: inherit; font-weight: 700; opacity: 1; }
+</style>
+</head>
+<body>
+<main aria-labelledby="title">
+  <h1 id="title">Card details</h1>
+  <div class="fields">
+    <dl><dt>Card number</dt><dd>0000 0000 0000 0000</dd></dl>
+    <div class="row">
+      <dl><dt>Expiry date</dt><dd>MM / YY</dd></dl>
+      <dl><dt>CVV</dt><dd>&bull;&bull;&bull;</dd></dl>
+    </div>
+    <dl><dt>Billing postcode</dt><dd>Enter postcode</dd></dl>
+  </div>
+  <button type="button" disabled>Continue</button>
+</main>
+</body>
+</html>
